@@ -1,6 +1,6 @@
 # Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning 
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE: 04-12-2026                                                                         
+### REGISTER NUMBER : 212224240074
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
 ### Installation Required 
@@ -49,9 +49,8 @@ tensorboard --logdir results
 16 Get the results by running the localhost on specific port ( shown in tensorboard)
 ```  
 ### Program:
-```
 1. File : RollerAgent.cs 
-
+```
 using UnityEngine;
 using Unity.MLAgents;
 using Unity.MLAgents.Sensors;
@@ -132,9 +131,10 @@ public class RollerAgent : Agent
         continuous[1] = Input.GetAxis("Vertical");
     }
 }
+```
 
 2. Create a "Rollerball.yaml" file (create a Config folder inside your project ) attach the following code 
-
+```
 behaviors:
   RollerBallBehavior:
     trainer_type: ppo
@@ -157,15 +157,20 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
+```
+
 ### Output:
 
+## Before Training 
+
+
+<img width="519" height="320" alt="600509401-73cba963-dcd3-4b00-958b-59f4434a991e" src="https://github.com/user-attachments/assets/963dbd79-a0c7-40ac-b8f3-b7ab05f92e05" />
 
 
 
+## After Training 
 
-
-
-
+<img width="421" height="292" alt="600509423-54f1e73d-d947-4134-8d8e-9513200d6ffc" src="https://github.com/user-attachments/assets/f8c6fc31-ad30-4887-927d-dc0ff049d79f" />
 
 ### Result:
 Thus the AI character was trained using reinforcement learning.
