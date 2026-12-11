@@ -31,10 +31,10 @@ To write a program to simulate the process of Pursue and Evade behavior in Unity
 5. Write a script for  Player_movement behavior and save it
 ```
 
-### OUTPUT
 
 
-``` 
+
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -56,7 +56,11 @@ public class Player_movement : MonoBehaviour
         
     }
 }
+```
+
 **Evader script**
+```
+
 public class Evader : MonoBehaviour
 {
     // Start is called before the first frame update
@@ -81,7 +85,11 @@ public class Evader : MonoBehaviour
         evade();          
      }
 }
+```
+
 **Pursuer script**
+```
+
 public class Pursuer: MonoBehaviour
 {
     // Start is called before the first frame update
@@ -105,6 +113,9 @@ public class Pursuer: MonoBehaviour
         pursue();          
      }
 }
+```
+
+```
 7. Attach the Script to each player,pursuer and Evader.
    Drag & Drop the Target from the Hierarchy into the "Target" field in the script component ( For pursuer and Evader).
 12. Run the game 
